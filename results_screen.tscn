@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://bgichn067el23"]
+
+[ext_resource type="Texture2D" uid="uid://7y4brl7xcsei" path="res://assets/results_bg.png" id="1_sf3t5"]
+[ext_resource type="FontFile" uid="uid://bvqow0q8nm2if" path="res://fonts/LEMONMILK-MediumItalic.otf" id="2_nnhxl"]
+[ext_resource type="Script" uid="uid://bieebhmq2kqo4" path="res://result.gd" id="3_jlpf8"]
+[ext_resource type="FontFile" uid="uid://le0y7dtc4w5x" path="res://fonts/Comic Sans MS.ttf" id="4_qohh1"]
+[ext_resource type="Script" uid="uid://cofukwdq4eoba" path="res://quit.gd" id="5_t6rhv"]
+
+[node name="Results Screen" type="Node2D" unique_id=817795085]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=162594943]
+position = Vector2(720, 540)
+scale = Vector2(1440, 1080)
+texture = ExtResource("1_sf3t5")
+
+[node name="Results" type="Label" parent="." unique_id=1300367342]
+offset_left = 510.0
+offset_top = 87.0
+offset_right = 880.0
+offset_bottom = 207.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("2_nnhxl")
+theme_override_font_sizes/font_size = 90
+text = "Results"
+
+[node name="Level" type="Label" parent="." unique_id=1162708321]
+offset_left = 223.0
+offset_top = 294.0
+offset_right = 696.0
+offset_bottom = 374.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("2_nnhxl")
+theme_override_font_sizes/font_size = 60
+text = "Level"
+horizontal_alignment = 2
+
+[node name="Level val" type="Label" parent="." unique_id=2138900449]
+offset_left = 726.0
+offset_top = 294.0
+offset_right = 997.0
+offset_bottom = 374.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("2_nnhxl")
+theme_override_font_sizes/font_size = 60
+text = "1"
+script = ExtResource("3_jlpf8")
+
+[node name="Total HP lost" type="Label" parent="." unique_id=1732751992]
+offset_left = 223.0
+offset_top = 364.0
+offset_right = 696.0
+offset_bottom = 444.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("2_nnhxl")
+theme_override_font_sizes/font_size = 60
+text = "Total HP lost"
+horizontal_alignment = 2
+
+[node name="Total HP lost val" type="Label" parent="." unique_id=1971788029]
+offset_left = 726.0
+offset_top = 364.0
+offset_right = 997.0
+offset_bottom = 444.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("2_nnhxl")
+theme_override_font_sizes/font_size = 60
+text = "1"
+script = ExtResource("3_jlpf8")
+type = 1
+
+[node name="Better luck next time" type="Label" parent="." unique_id=1032963058]
+offset_left = 406.0
+offset_top = 818.0
+offset_right = 1027.0
+offset_bottom = 903.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("4_qohh1")
+theme_override_font_sizes/font_size = 60
+text = "Better luck next time!"
+
+[node name="Quit" type="Button" parent="." unique_id=1379813794]
+offset_left = 642.0
+offset_top = 968.0
+offset_right = 805.0
+offset_bottom = 1061.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("4_qohh1")
+theme_override_font_sizes/font_size = 60
+text = "Quit"
+script = ExtResource("5_t6rhv")
+
+[connection signal="pressed" from="Quit" to="Quit" method="_on_pressed"]

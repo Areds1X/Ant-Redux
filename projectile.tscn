@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cdk2257muxcur"]
+
+[ext_resource type="Texture2D" uid="uid://4jechuc0j44a" path="res://assets/particle.png" id="1_a85iw"]
+[ext_resource type="Script" uid="uid://cyuld5w00175q" path="res://projectile.gd" id="1_qxf0c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c81ke"]
+size = Vector2(10, 10)
+
+[node name="Projectile" type="RigidBody2D" unique_id=45190601]
+z_index = -1
+collision_layer = 8
+collision_mask = 0
+gravity_scale = 0.0
+script = ExtResource("1_qxf0c")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2076088801]
+modulate = Color(0.5890956, 0.5890956, 0.5890956, 1)
+scale = Vector2(10, 10)
+texture = ExtResource("1_a85iw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1011148876]
+shape = SubResource("RectangleShape2D_c81ke")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=299665719]
+show_rect = false
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_when_exits_screen"]

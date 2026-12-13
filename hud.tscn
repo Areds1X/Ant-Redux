@@ -1,0 +1,171 @@
+[gd_scene format=3 uid="uid://dqum7kkt30mhe"]
+
+[ext_resource type="FontFile" uid="uid://bvqow0q8nm2if" path="res://fonts/LEMONMILK-MediumItalic.otf" id="1_64ctp"]
+[ext_resource type="Texture2D" uid="uid://cwkn8ow2qqrid" path="res://assets/stamina.png" id="2_8sq4i"]
+[ext_resource type="Script" uid="uid://d2djfa124uxc5" path="res://hp_shake.gd" id="2_61f8s"]
+[ext_resource type="Script" uid="uid://nxggak3s3rnl" path="res://hp_value_label.gd" id="2_640wx"]
+[ext_resource type="FontFile" uid="uid://bi5b7l2irenm8" path="res://fonts/LEMONMILK-RegularItalic.otf" id="4_640wx"]
+[ext_resource type="Script" uid="uid://dvt335vgo5yfa" path="res://debug_octopus_count.gd" id="4_g10ll"]
+[ext_resource type="Script" uid="uid://dkejgtgbddoqe" path="res://level_label.gd" id="5_1xsix"]
+[ext_resource type="Script" uid="uid://l3q7snn1j165" path="res://bazooka_cooldown.gd" id="5_a2258"]
+[ext_resource type="Script" uid="uid://g8ir4nn0fdvb" path="res://321_label.gd" id="6_rftc2"]
+[ext_resource type="FontFile" uid="uid://le0y7dtc4w5x" path="res://fonts/Comic Sans MS.ttf" id="9_gpiub"]
+[ext_resource type="Script" uid="uid://cofukwdq4eoba" path="res://quit.gd" id="10_amv7k"]
+
+[node name="HUD" type="Node2D" unique_id=964868207]
+z_index = 5
+
+[node name="\'HP\' text" type="Label" parent="." unique_id=1667870063]
+offset_left = 12.0
+offset_top = 936.0
+offset_right = 172.0
+offset_bottom = 1096.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("1_64ctp")
+theme_override_font_sizes/font_size = 120
+text = "HP"
+script = ExtResource("2_61f8s")
+
+[node name="HP value" type="Label" parent="." unique_id=1483073928]
+offset_left = 172.0
+offset_top = 936.0
+offset_right = 411.0
+offset_bottom = 1096.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("1_64ctp")
+theme_override_font_sizes/font_size = 120
+text = "5/5"
+horizontal_alignment = 2
+script = ExtResource("2_640wx")
+
+[node name="debug octopus count" type="Label" parent="." unique_id=2099584273]
+visible = false
+offset_left = 1193.0
+offset_top = 12.0
+offset_right = 1432.0
+offset_bottom = 172.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("1_64ctp")
+theme_override_font_sizes/font_size = 60
+text = "0"
+horizontal_alignment = 2
+script = ExtResource("4_g10ll")
+
+[node name="Bazooka cooldown" type="Label" parent="." unique_id=803769917]
+offset_left = 1161.0
+offset_top = 850.0
+offset_right = 1421.0
+offset_bottom = 970.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("4_640wx")
+theme_override_font_sizes/font_size = 90
+text = "0.50"
+horizontal_alignment = 2
+script = ExtResource("5_a2258")
+
+[node name="Level label" type="Label" parent="." unique_id=1937621179]
+offset_left = 247.0
+offset_top = 150.0
+offset_right = 1193.0
+offset_bottom = 310.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("4_640wx")
+theme_override_font_sizes/font_size = 120
+text = "Level 1"
+horizontal_alignment = 1
+script = ExtResource("5_1xsix")
+
+[node name="321 label left" type="Label" parent="." unique_id=369136280]
+offset_left = 50.0
+offset_top = 460.0
+offset_right = 286.0
+offset_bottom = 620.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("4_640wx")
+theme_override_font_sizes/font_size = 120
+text = "go!"
+horizontal_alignment = 1
+script = ExtResource("6_rftc2")
+
+[node name="321 label right" type="Label" parent="." unique_id=1242016049]
+offset_left = 1154.0
+offset_top = 460.0
+offset_right = 1390.0
+offset_bottom = 620.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("4_640wx")
+theme_override_font_sizes/font_size = 120
+text = "go!"
+horizontal_alignment = 1
+script = ExtResource("6_rftc2")
+
+[node name="You win" type="Label" parent="." unique_id=1486681852]
+visible = false
+offset_left = 595.0
+offset_top = 497.0
+offset_right = 855.0
+offset_bottom = 602.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = ExtResource("9_gpiub")
+theme_override_font_sizes/font_size = 75
+text = "You win"
+
+[node name="Quit" type="Button" parent="You win" unique_id=2033147334]
+visible = false
+layout_mode = 0
+offset_left = 51.0
+offset_top = 360.0
+offset_right = 214.0
+offset_bottom = 453.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("9_gpiub")
+theme_override_font_sizes/font_size = 60
+text = "Quit"
+script = ExtResource("10_amv7k")
+
+[node name="Stamina" type="Sprite2D" parent="." unique_id=1466305295]
+position = Vector2(927, 1019)
+scale = Vector2(1.0000001, 0.925)
+texture = ExtResource("2_8sq4i")
+
+[connection signal="pressed" from="You win/Quit" to="You win/Quit" method="_on_pressed"]
